@@ -44,7 +44,8 @@ export default function Home() {
     setError(null);
 
     try {
-      const response = await fetch("/api/chat", {
+      const apiUrl = process.env.NEXT_PUBLIC_API_URL || "";
+      const response = await fetch(`${apiUrl}/api/chat`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -264,7 +265,7 @@ export default function Home() {
             </button>
           </div>
           <p className="text-xs text-gray-500 mt-2 text-center">
-            Powered by RAG with Gemini AI - specialized for automotive engineering
+            Powered by RAG with Groq AI - specialized for automotive engineering
           </p>
         </form>
       </div>

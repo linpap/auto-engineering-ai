@@ -1,0 +1,208 @@
+# Automotive Transmission Systems
+
+## Overview
+
+The transmission transfers power from the engine to the wheels while allowing the driver (or computer) to select different gear ratios for optimal performance and efficiency.
+
+## Manual Transmission
+
+### How It Works
+- Driver manually selects gears using gear lever and clutch pedal
+- Clutch pedal disengages engine from transmission for gear changes
+- Gear lever moves selector forks to engage different gear sets
+
+### Components
+- **Clutch**: Friction disc that connects/disconnects engine from transmission
+- **Flywheel**: Mounted to crankshaft, provides rotating mass for smooth engagement
+- **Input Shaft**: Receives power from clutch
+- **Countershaft**: Contains drive gears
+- **Output Shaft**: Sends power to differential
+- **Synchronizers**: Match gear speeds for smooth shifting
+- **Gear Lever**: Driver's interface for selecting gears
+
+### Advantages
+- More fuel-efficient (fewer parasitic losses)
+- Lower purchase and maintenance costs
+- Greater driver control
+- More engaging driving experience
+- Generally more reliable and durable
+
+### Disadvantages
+- Requires more driver skill and attention
+- Can be tiring in heavy traffic
+- Learning curve for new drivers
+- Declining availability (only 2.4% of US cars by 2020)
+
+### Gear Ratios
+- **1st Gear**: Highest ratio (e.g., 3.5:1) - maximum torque for starting
+- **2nd-4th Gears**: Progressive ratios for acceleration
+- **5th/6th Gear**: Lowest ratio (e.g., 0.8:1) - overdrive for highway cruising
+- **Reverse**: Uses idler gear to reverse rotation
+
+## Automatic Transmission
+
+### How It Works
+- Uses torque converter instead of clutch
+- Planetary gear sets provide different ratios
+- Hydraulic system controls gear selection
+- Computer determines optimal shift points based on speed, throttle, and load
+
+### Components
+- **Torque Converter**: Fluid coupling between engine and transmission
+  - Impeller (pump): Driven by engine
+  - Turbine: Drives transmission input
+  - Stator: Redirects fluid for torque multiplication
+  - Lock-up clutch: Eliminates slip at cruising speeds
+
+- **Planetary Gear Sets**: Compact gear arrangements
+  - Sun gear (center)
+  - Planet gears (orbit sun gear)
+  - Ring gear (outer)
+  - Holding different elements creates different ratios
+
+- **Clutch Packs and Bands**: Engage/disengage gear elements
+- **Valve Body**: Hydraulic control center
+- **Transmission Control Module (TCM)**: Electronic brain
+
+### Modern Features
+- 8, 9, 10, or even 11 speeds for optimal efficiency
+- Adaptive shift logic learns driver behavior
+- Sport/Eco/Normal modes
+- Manual mode with paddle shifters
+- Skip-shift capability for faster acceleration
+
+### Advantages
+- Easier to drive, especially in traffic
+- No clutch wear from driver error
+- Modern units rival manual efficiency
+- Better for towing with torque converter
+
+### Disadvantages
+- Higher initial cost
+- More complex, expensive repairs
+- Historically less fuel-efficient (improving)
+- Less driver engagement
+
+## Continuously Variable Transmission (CVT)
+
+### How It Works
+- Uses two cone-shaped pulleys connected by a belt or chain
+- Pulleys change their effective diameter continuously
+- No fixed gear ratios - infinite ratios within range
+- Computer controls pulley positions for optimal ratio
+
+### Components
+- **Primary (Drive) Pulley**: Connected to engine
+- **Secondary (Driven) Pulley**: Connected to wheels
+- **Steel Belt or Chain**: Transfers power between pulleys
+- **Hydraulic System**: Controls pulley positions
+- **Torque Converter or Clutch**: Initial engagement
+
+### How Pulleys Work
+- Each pulley has two cones that can move closer or farther apart
+- When cones are far apart: Belt rides lower, smaller effective diameter
+- When cones are close: Belt rides higher, larger effective diameter
+- Primary and secondary move opposite to each other
+
+### Advantages
+- Optimal engine efficiency (engine stays at peak power/efficiency RPM)
+- Smooth, seamless acceleration
+- Compact and lightweight
+- Excellent fuel economy
+- No shift shock
+
+### Disadvantages
+- "Rubber band" feel during acceleration
+- Droning noise under load
+- Higher repair costs than manual
+- Shorter lifespan than traditional automatic
+- Limited towing capacity
+- Not suited for high-torque applications
+
+### Common Applications
+- Honda, Toyota, Nissan, Subaru compact/mid-size vehicles
+- Hybrid vehicles (eCVT)
+- Scooters and ATVs
+
+## Dual-Clutch Transmission (DCT)
+
+### How It Works
+- Essentially two manual transmissions in one
+- One clutch handles odd gears (1, 3, 5, 7)
+- Other clutch handles even gears (2, 4, 6)
+- Pre-selects next gear for near-instantaneous shifts
+
+### Advantages
+- Faster shifts than any other transmission
+- Manual transmission efficiency
+- No torque interruption during shifts
+- Excellent for performance applications
+
+### Disadvantages
+- Can be jerky at low speeds
+- Complex and expensive to repair
+- Not ideal for stop-and-go traffic
+- Heat management challenges
+
+### Common Applications
+- Volkswagen DSG
+- Porsche PDK
+- Ford PowerShift
+- BMW M DCT
+
+## Automated Manual Transmission (AMT)
+
+### How It Works
+- Manual transmission with automated clutch and shifting
+- Computer controls clutch actuator and shift mechanism
+- Lower cost than traditional automatic
+
+### Characteristics
+- Economy-focused, found in budget vehicles
+- Noticeable shift pauses
+- Lower efficiency than DCT
+- Simple and cost-effective
+
+## Transfer Case (4WD/AWD)
+
+### Purpose
+- Distributes power between front and rear axles
+- Provides low-range gearing for off-road use
+
+### Types
+- **Part-Time 4WD**: Driver selects 2WD or 4WD (not for dry pavement in 4WD)
+- **Full-Time 4WD**: Always engaged with center differential
+- **AWD**: Automatic power distribution, no low range
+
+## Differential
+
+### Purpose
+- Allows wheels to rotate at different speeds during turns
+- Final gear reduction
+- Changes rotation axis 90° (in RWD/AWD)
+
+### Types
+- **Open Differential**: Standard, allows free wheel speed difference
+- **Limited-Slip Differential (LSD)**: Limits speed difference, better traction
+- **Locking Differential**: Locks both wheels together for maximum traction
+- **Electronic Differential**: Uses brakes to simulate LSD effect
+
+## Transmission Fluid
+
+### Purpose
+- Lubricates moving parts
+- Cools transmission
+- Transmits hydraulic pressure (automatic)
+- Protects seals and gaskets
+
+### Types
+- **ATF (Automatic Transmission Fluid)**: For automatics, specific type per manufacturer
+- **Manual Transmission Fluid**: Often gear oil (75W-90) or specific MTF
+- **CVT Fluid**: Specialized for CVT belt/chain friction requirements
+- **DCT Fluid**: Specific to dual-clutch requirements
+
+### Maintenance
+- Check manufacturer recommendations
+- Typically 30,000-100,000 mile intervals
+- Some "lifetime" fluids still benefit from changes
+- Use correct specification fluid only

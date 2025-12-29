@@ -1,0 +1,144 @@
+# Automotive Engine Fundamentals
+
+## Engine Types
+
+Modern vehicles use a variety of engine technologies:
+
+### 1. Internal Combustion Engines (ICE)
+- **Gasoline Engines**: Use spark ignition to combust a mixture of air and fuel
+- **Diesel Engines**: Use compression ignition, more efficient but produce more NOx
+
+### 2. Electric Engines
+- Powered by batteries (lithium-ion most common)
+- Zero direct emissions
+- Instant torque delivery
+- Regenerative braking capability
+
+### 3. Hybrid Engines
+- Combine ICE with electric motors
+- Seamlessly switch between power sources based on driving conditions
+- Improved fuel economy and reduced emissions
+- Types: Mild hybrid, Full hybrid, Plug-in hybrid (PHEV)
+
+### 4. Hydrogen Fuel Cell Engines
+- Convert hydrogen to electricity
+- Only byproduct is water
+- Quick refueling compared to battery EVs
+- Limited infrastructure currently
+
+## Key Engine Components
+
+### Pistons
+Cylindrical devices that move up and down in the cylinder. They convert the pressure from combustion into rotational motion through the connecting rod. Made from aluminum alloy for light weight and heat dissipation.
+
+### Cylinder Block
+The main structure that houses the cylinders and other fundamental parts of the engine. Typically made from cast iron or aluminum. Contains water jackets for cooling.
+
+### Crankshaft
+Converts the piston's linear (up and down) motion into rotational motion. Connected to pistons via connecting rods. Drives the transmission, alternator, and other accessories via belts/chains.
+
+### Camshaft
+Responsible for opening and closing the engine's intake and exhaust valves at precise timing. Located in the cylinder head (OHC) or block (pushrod engines). Driven by timing belt or chain from crankshaft.
+
+### Fuel Injector
+Delivers precisely metered fuel to the combustion chamber. Modern engines use:
+- Port Fuel Injection (PFI): Injects into intake manifold
+- Direct Injection (DI): Injects directly into cylinder
+- Dual injection: Combines both methods
+
+### Spark Plug
+Ignites the air/fuel mixture in gasoline engines. Produces an electrical spark at precisely timed intervals. Gap and heat range must match engine specifications.
+
+### Valves
+- Intake valves: Allow air/fuel mixture into cylinder
+- Exhaust valves: Allow burnt gases to exit
+- Modern engines typically have 4 valves per cylinder (2 intake, 2 exhaust)
+
+## Engine Systems
+
+### Lubrication System
+- Circulates oil to reduce friction between moving parts
+- Oil pump pressurizes oil
+- Oil filter removes contaminants
+- Oil cooler maintains optimal temperature
+- Check oil level regularly; change per manufacturer schedule
+
+### Cooling System
+- Maintains optimal operating temperature (195-220°F / 90-105°C)
+- Components: Radiator, water pump, thermostat, coolant
+- Coolant provides freeze protection, boil-over protection, and corrosion prevention
+- Pressurized system raises boiling point
+
+### Fuel System
+- Delivers fuel from tank to engine
+- Components: Fuel pump, fuel filter, fuel lines, fuel rail, injectors
+- Modern systems operate at 40-60 PSI (port injection) or 2000+ PSI (direct injection)
+
+### Ignition System
+- Provides spark at correct timing
+- Components: Ignition coils, spark plugs, control module
+- Modern systems are distributorless (coil-on-plug or wasted spark)
+
+### Intake System
+- Delivers air to engine
+- Components: Air filter, throttle body, intake manifold
+- Mass Air Flow (MAF) or Manifold Absolute Pressure (MAP) sensors measure airflow
+
+### Exhaust System
+- Removes combustion byproducts
+- Components: Exhaust manifold, catalytic converter, muffler, oxygen sensors
+- Catalytic converter reduces harmful emissions (HC, CO, NOx)
+
+## Four-Stroke Engine Cycle
+
+1. **Intake Stroke**: Piston moves down, intake valve opens, air/fuel enters
+2. **Compression Stroke**: Piston moves up, both valves closed, mixture compressed
+3. **Power Stroke**: Spark ignites mixture, expanding gases push piston down
+4. **Exhaust Stroke**: Piston moves up, exhaust valve opens, burnt gases expelled
+
+## Engine Performance Metrics
+
+### Horsepower (HP)
+- Measure of work done over time
+- HP = (Torque × RPM) / 5252
+- Higher HP = higher top speed potential
+
+### Torque
+- Rotational force produced by engine
+- Measured in lb-ft or Nm
+- Higher torque = better acceleration and towing capability
+
+### Displacement
+- Total volume of all cylinders
+- Measured in liters or cubic centimeters/inches
+- Generally, larger displacement = more power potential
+
+### Compression Ratio
+- Ratio of cylinder volume at bottom vs. top of stroke
+- Higher ratio = more efficiency but requires higher octane fuel
+- Typical gasoline: 10:1 to 13:1
+- Diesel: 15:1 to 23:1
+
+## Common Engine Configurations
+
+### Inline Engines (I4, I6)
+- Cylinders in a single row
+- Simple, compact design
+- I4 most common in compact/mid-size cars
+- I6 smooth due to inherent balance
+
+### V Engines (V6, V8)
+- Cylinders in two banks at an angle (60° or 90°)
+- Shorter than inline, fits transverse layouts
+- V8 popular in trucks and performance cars
+
+### Boxer/Flat Engines (H4, H6)
+- Cylinders horizontally opposed
+- Low center of gravity
+- Used by Subaru and Porsche
+
+### Rotary (Wankel) Engine
+- Uses rotating triangular rotor instead of pistons
+- High power-to-weight ratio
+- Compact design
+- Used by Mazda (RX-7, RX-8)

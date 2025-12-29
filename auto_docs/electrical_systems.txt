@@ -1,0 +1,315 @@
+# Automotive Electrical Systems
+
+## Overview
+
+Modern vehicles contain complex electrical systems that control everything from engine operation to comfort features. Understanding these systems is essential for diagnosis and repair.
+
+## Battery
+
+### Purpose
+- Stores electrical energy
+- Provides power for starting
+- Stabilizes voltage in electrical system
+- Powers accessories when engine off
+
+### Specifications
+- **Voltage**: 12V nominal (12.6V fully charged)
+- **CCA (Cold Cranking Amps)**: Starting power at 0°F
+- **Reserve Capacity**: Minutes of operation at 25A draw
+- **Ah (Amp Hours)**: Total capacity
+
+### Types
+- **Lead-Acid (Flooded)**: Traditional, requires maintenance
+- **AGM (Absorbed Glass Mat)**: Sealed, vibration resistant, longer life
+- **EFB (Enhanced Flooded)**: Improved for start-stop systems
+- **Lithium-Ion**: Lightweight, used in some performance/hybrid vehicles
+
+### Maintenance
+- Clean terminals (corrosion causes resistance)
+- Check electrolyte level (flooded batteries)
+- Load test annually
+- Replace every 3-5 years typically
+- Secure mounting (vibration damages plates)
+
+### Testing
+- **Open Circuit Voltage**: Should be 12.6V+ when charged
+- **Load Test**: Voltage under load (should stay above 9.6V)
+- **Conductance Test**: Measures internal condition
+- **Charging System Test**: Should charge at 13.8-14.8V
+
+## Charging System
+
+### Alternator
+- Generates AC power, converted to DC
+- Driven by serpentine belt
+- Output: 13.8-14.8V, 80-200+ amps
+
+### Components
+- **Rotor**: Electromagnet, spins inside stator
+- **Stator**: Stationary windings where power generated
+- **Rectifier**: Converts AC to DC (diode bridge)
+- **Voltage Regulator**: Controls output voltage
+- **Bearings**: Support rotor shaft
+- **Pulley**: Belt drive connection
+
+### Operation
+1. Battery provides initial field current to rotor
+2. Spinning rotor creates moving magnetic field
+3. Magnetic field induces AC current in stator
+4. Rectifier converts to DC
+5. Regulator controls field current to maintain voltage
+
+### Testing
+- Voltage at battery: 13.8-14.8V engine running
+- Voltage drop test: Less than 0.5V between alternator and battery
+- Ripple test: Excessive ripple indicates bad diodes
+- Output test: Compare actual output to rated capacity
+
+## Starting System
+
+### Starter Motor
+- High-torque DC motor
+- Engages flywheel/flexplate ring gear
+- Draws 100-300+ amps during cranking
+
+### Components
+- **Armature**: Rotating part with windings
+- **Field Coils**: Create magnetic field
+- **Solenoid**: Engages starter drive, connects power
+- **Starter Drive (Bendix)**: Gear that engages flywheel
+- **Overrunning Clutch**: Protects starter after engine starts
+
+### Starting Circuit
+1. Key/button activates starter relay/solenoid
+2. Solenoid connects battery to starter motor
+3. Solenoid also pushes starter drive into engagement
+4. Motor spins, turning engine
+5. Engine starts, overrunning clutch disengages
+
+### Testing
+- Battery must be fully charged first
+- Voltage drop test on positive circuit (less than 0.5V)
+- Voltage drop test on ground circuit (less than 0.3V)
+- Current draw test (compare to specifications)
+- Starter amperage typically 150-250A
+
+## Lighting Systems
+
+### Headlights
+
+**Halogen**
+- Standard incandescent with halogen gas
+- 55W/65W typical
+- 1000-2000 hour life
+- Easy replacement
+
+**HID (High-Intensity Discharge)**
+- Electric arc through xenon gas
+- 35W with much higher output
+- Requires ballast and igniter
+- 2000-3000 hour life
+- Must be properly aimed
+
+**LED**
+- Light-emitting diodes
+- Very low power consumption
+- 25,000+ hour life
+- Instant on, no warm-up
+- Often sealed units
+
+**Adaptive Headlights**
+- Swivel with steering input
+- Adjust beam pattern based on speed
+- May include automatic high-beam control
+
+### Other Lighting
+- **Tail lights/Brake lights**: Red, brake lights brighter
+- **Turn signals**: Amber (front may be red rear)
+- **Reverse lights**: White
+- **DRL (Daytime Running Lights)**: Always on, safety feature
+- **Fog lights**: Low, wide beam pattern
+- **Interior lighting**: Dome, map, instrument cluster
+
+## Ignition System
+
+### Components
+
+**Ignition Coil**
+- Transforms 12V to 25,000-50,000V
+- Modern: Coil-on-plug (COP) or coil pack
+- Contains primary and secondary windings
+
+**Spark Plug**
+- Creates spark to ignite air/fuel mixture
+- Gap specification critical (0.028-0.060" typical)
+- Types: Copper, platinum, iridium
+- Iridium lasts longest (60,000-100,000 miles)
+
+**Ignition Module/ECM**
+- Controls ignition timing
+- Triggers coil(s) at correct moment
+- Receives input from crank/cam sensors
+
+### Operation
+1. ECM determines timing from sensors
+2. ECM signals ignition module/coil driver
+3. Primary circuit interrupted
+4. Magnetic field collapse induces high voltage in secondary
+5. High voltage jumps spark plug gap
+6. Spark ignites air/fuel mixture
+
+### Ignition Timing
+- Controlled by ECM based on:
+  - Engine RPM
+  - Load (throttle position, MAP)
+  - Coolant temperature
+  - Knock sensor input
+  - Other factors
+
+## Computer Systems
+
+### ECM/PCM (Engine/Powertrain Control Module)
+- Main computer controlling engine and transmission
+- Receives inputs from dozens of sensors
+- Controls outputs (injectors, coils, solenoids)
+- Stores diagnostic trouble codes
+
+### Other Modules
+- **TCM**: Transmission control
+- **BCM**: Body control (lights, locks, windows)
+- **ABS Module**: Anti-lock brakes
+- **Airbag Module**: SRS system
+- **HVAC Module**: Climate control
+- **Instrument Cluster**: May be networked module
+
+### Communication Networks
+- **CAN (Controller Area Network)**: High-speed data bus
+- **LIN (Local Interconnect Network)**: Low-speed, simple devices
+- **FlexRay**: Very high-speed, safety systems
+- Modules share data over network wires
+
+## Sensors
+
+### Engine Sensors
+
+**Mass Air Flow (MAF)**
+- Measures incoming air mass
+- Hot wire or hot film type
+- Critical for fuel calculation
+
+**Manifold Absolute Pressure (MAP)**
+- Measures intake manifold vacuum/pressure
+- Used for load calculation
+- Some engines use both MAF and MAP
+
+**Throttle Position Sensor (TPS)**
+- Measures throttle opening
+- Potentiometer or non-contact type
+- Drive-by-wire systems use dual sensors
+
+**Coolant Temperature Sensor (CTS)**
+- Measures engine temperature
+- Affects fuel mixture, timing, fan operation
+- Thermistor type (resistance changes with temp)
+
+**Oxygen Sensors (O2)**
+- Measures oxygen in exhaust
+- Narrow-band or wide-band types
+- Upstream: Fuel control
+- Downstream: Catalyst monitoring
+
+**Crankshaft Position Sensor (CKP)**
+- Determines engine position and RPM
+- Hall effect or variable reluctance
+- Essential for ignition and injection timing
+
+**Camshaft Position Sensor (CMP)**
+- Identifies which cylinder is firing
+- Required for sequential injection
+- Used for variable valve timing control
+
+**Knock Sensor**
+- Detects engine knock/detonation
+- Piezoelectric vibration sensor
+- ECM retards timing when knock detected
+
+### Other Sensors
+- **Vehicle Speed Sensor (VSS)**
+- **Wheel Speed Sensors (ABS)**
+- **Steering Angle Sensor**
+- **Ambient Temperature Sensor**
+- **Transmission sensors** (speed, temp, pressure)
+
+## Actuators
+
+### Fuel Injectors
+- Solenoid-operated valves
+- Controlled by ECM pulse width
+- Port injection or direct injection
+- Resistance: 2-4 ohms (peak/hold) or 12-16 ohms (saturated)
+
+### Idle Air Control Valve
+- Controls idle speed
+- Stepper motor or solenoid type
+- May be integrated in electronic throttle
+
+### Electronic Throttle Body
+- Motor-controlled throttle plate
+- Replaces cable-operated throttle
+- Includes TPS sensors
+- Enables cruise control, traction control integration
+
+### Variable Valve Timing Solenoids
+- Control oil flow to VVT mechanism
+- Adjust cam timing for performance/efficiency
+- Controlled by ECM based on operating conditions
+
+### EVAP Solenoids
+- Purge valve: Controls vapor flow to engine
+- Vent valve: Controls canister venting
+- Part of emissions system
+
+## Wiring and Circuits
+
+### Wire Sizing
+- Measured in AWG (American Wire Gauge)
+- Lower number = thicker wire
+- Must be adequate for current draw
+- Undersized wire causes voltage drop and heat
+
+### Circuit Protection
+- **Fuses**: One-time protection, replace when blown
+- **Fusible Links**: Wire-type fuse for high-current circuits
+- **Circuit Breakers**: Self-resetting protection
+
+### Connectors
+- Weather-sealed for underhood/exterior
+- Multiple terminal types
+- Corrosion is common failure point
+- Use dielectric grease for protection
+
+### Ground Circuits
+- Equally important as positive circuits
+- Multiple ground points throughout vehicle
+- Corrosion causes many electrical problems
+- Ground straps connect engine to body
+
+## Electrical Testing
+
+### Multimeter Tests
+- **Voltage**: Available electrical pressure
+- **Resistance**: Opposition to current flow
+- **Current**: Actual electron flow (amperage)
+- **Continuity**: Unbroken path exists
+
+### Voltage Drop Testing
+- Most important electrical test
+- Measures resistance in a circuit under load
+- Should be minimal (0.1-0.5V max)
+- High drop indicates resistance (corrosion, loose connection)
+
+### Parasitic Draw Test
+- Measures current drain with vehicle off
+- Normal: 25-50 milliamps
+- Excessive: Drains battery overnight
+- Requires systematic circuit isolation

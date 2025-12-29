@@ -1,0 +1,331 @@
+# Braking and Suspension Systems
+
+## Braking System Overview
+
+The braking system converts the vehicle's kinetic energy into heat through friction, slowing or stopping the vehicle. Modern vehicles use hydraulic brake systems with electronic assistance.
+
+## Brake System Components
+
+### Brake Pedal and Booster
+- **Brake Pedal**: Driver interface, provides mechanical advantage
+- **Brake Booster**: Uses engine vacuum (or electric pump) to multiply pedal force
+- **Pushrod**: Connects booster to master cylinder
+
+### Master Cylinder
+- Converts mechanical force to hydraulic pressure
+- Contains two separate circuits (front/rear or diagonal split)
+- Reservoir stores brake fluid
+- Failure of one circuit leaves the other operational
+
+### Brake Lines and Hoses
+- **Hard Lines**: Steel tubing, runs along frame
+- **Flexible Hoses**: Connect hard lines to moving components (calipers)
+- Must withstand high pressure (1000-2000+ PSI)
+
+### Disc Brakes (Front, often Rear)
+
+**Brake Rotor (Disc)**
+- Cast iron or carbon-ceramic disc attached to hub
+- Vented rotors have internal cooling fins
+- Drilled/slotted rotors improve heat dissipation and wet performance
+- Minimum thickness specification must be maintained
+
+**Brake Caliper**
+- Houses pistons and brake pads
+- Floating caliper: One or two pistons, caliper slides
+- Fixed caliper: Pistons on both sides, more powerful
+- Contains bleeder valve for fluid service
+
+**Brake Pads**
+- Friction material bonded to metal backing plate
+- Types: Organic, semi-metallic, ceramic
+- Wear indicators (squealer tabs) warn when replacement needed
+- Typical life: 30,000-70,000 miles depending on driving
+
+### Drum Brakes (Rear, older vehicles)
+
+**Brake Drum**
+- Cast iron cylinder attached to hub
+- Shoes press outward against inner surface
+
+**Brake Shoes**
+- Curved friction material
+- Leading shoe does most of the work
+- Self-energizing design amplifies braking force
+
+**Wheel Cylinder**
+- Hydraulic actuator pushes shoes outward
+- Two pistons, one for each shoe
+
+**Return Springs and Adjusters**
+- Springs retract shoes when released
+- Self-adjusters maintain proper clearance
+
+### Parking Brake
+- Mechanical system (cable operated)
+- Acts on rear brakes (drum shoes or disc caliper)
+- Electric parking brakes becoming common
+- Should hold vehicle on 30% grade
+
+## Brake Fluid
+
+### Types (DOT Ratings)
+- **DOT 3**: Glycol-based, 401°F dry/284°F wet boiling point
+- **DOT 4**: Glycol-based, 446°F dry/311°F wet, common in modern vehicles
+- **DOT 5**: Silicone-based, not compatible with others, rarely used
+- **DOT 5.1**: Glycol-based (not silicone), highest performance
+
+### Properties
+- Hygroscopic: Absorbs moisture from air
+- Moisture lowers boiling point (wet vs. dry rating)
+- Should be replaced every 2-3 years
+- Never mix different types
+
+## Anti-Lock Braking System (ABS)
+
+### Purpose
+- Prevents wheel lockup during hard braking
+- Maintains steering control
+- Reduces stopping distance on slippery surfaces
+
+### Components
+- **Wheel Speed Sensors**: Monitor individual wheel speeds
+- **ABS Module**: Processes sensor data, controls valves
+- **Hydraulic Unit**: Contains valves and pump
+- **ABS Warning Light**: Indicates system faults
+
+### Operation
+1. Sensors detect wheel deceleration rate
+2. If lockup imminent, module activates
+3. Valves reduce pressure to affected wheel
+4. Pump maintains overall system pressure
+5. Cycles rapidly (15-20 times/second)
+6. Driver feels pulsation in pedal (normal)
+
+## Electronic Stability Control (ESC/ESP)
+
+### Purpose
+- Prevents skidding and loss of control
+- Compares driver intent with actual vehicle direction
+- Required on all US vehicles since 2012
+
+### Additional Sensors
+- Steering angle sensor
+- Yaw rate sensor
+- Lateral acceleration sensor
+
+### Operation
+- Detects oversteer or understeer conditions
+- Applies individual wheel brakes to correct
+- May reduce engine power
+- Cannot overcome physics (speed too high for conditions)
+
+## Brake System Maintenance
+
+### Inspection Points
+- Pad/shoe thickness (minimum 2-3mm)
+- Rotor thickness and condition (scoring, warping)
+- Brake lines for leaks, damage, corrosion
+- Caliper slides and pins (lubrication)
+- Brake fluid level and condition
+
+### Warning Signs
+- Squealing or grinding noise
+- Vibration/pulsation when braking
+- Vehicle pulls to one side
+- Soft or spongy pedal
+- Brake warning light
+- Longer stopping distances
+
+---
+
+## Suspension System Overview
+
+The suspension system supports vehicle weight, absorbs road irregularities, maintains tire contact with road, and provides steering control.
+
+## Suspension Components
+
+### Springs
+
+**Coil Springs**
+- Most common type
+- Steel wire wound in helix shape
+- Progressive rate springs stiffen as compressed
+- Located at each wheel (or combined with struts)
+
+**Leaf Springs**
+- Multiple steel strips stacked together
+- Common on trucks and SUVs (rear)
+- Simple, durable, good load capacity
+- Provides some lateral location
+
+**Torsion Bars**
+- Steel bar that twists to absorb bumps
+- Used on some trucks (front)
+- Adjustable for ride height
+
+**Air Springs**
+- Rubber bladder filled with compressed air
+- Adjustable height and stiffness
+- Used in luxury vehicles and commercial trucks
+- Requires compressor and control system
+
+### Shock Absorbers
+
+**Purpose**
+- Control spring oscillation (damping)
+- Prevent excessive bouncing
+- Maintain tire contact with road
+
+**Operation**
+- Piston moves through oil-filled cylinder
+- Oil forced through small orifices
+- Converts kinetic energy to heat
+- Compression damping (hitting bump)
+- Rebound damping (spring extending)
+
+**Types**
+- Twin-tube: Standard, economical
+- Monotube: Better cooling, performance applications
+- Gas-charged: Reduces foaming/fade
+- Adjustable: Variable damping rates
+
+### Struts (MacPherson Strut)
+
+- Combines shock absorber and structural support
+- Coil spring mounted around strut body
+- Upper mount attaches to body
+- Lower mount connects to steering knuckle
+- Common front suspension design
+- Strut replacement requires spring compressor (dangerous)
+
+### Control Arms
+
+**Purpose**
+- Connect wheel assembly to frame/body
+- Allow vertical wheel movement
+- Control wheel position during travel
+
+**Types**
+- A-arms (wishbones): Triangular, upper and lower
+- L-arms: Lower control arm shape
+- Multilink: Multiple arms for precise control
+
+### Ball Joints
+
+- Spherical bearing allowing rotation in multiple axes
+- Connect control arms to steering knuckle
+- Load-carrying (supports weight) or follower (steering only)
+- Wear leads to clunking, loose steering
+- Critical safety component
+
+### Bushings
+
+- Rubber or polyurethane isolators
+- Connect suspension components
+- Absorb vibration and noise
+- Wear leads to clunking, poor handling
+- Polyurethane: Firmer, longer lasting, more NVH
+
+### Sway Bar (Anti-Roll Bar)
+
+- Torsion bar connecting left and right suspension
+- Reduces body roll in corners
+- Transfers force from outside wheel to inside wheel
+- Adjustable bars available for performance tuning
+- Connected via end links to control arms or struts
+
+### Steering Knuckle (Upright)
+
+- Connects wheel hub to suspension
+- Contains or supports wheel bearing
+- Steering arm attachment point
+- Caliper mounting point
+
+## Suspension Types
+
+### Front Suspension
+
+**MacPherson Strut**
+- Most common, compact, economical
+- Strut is structural member
+- Limited camber adjustment
+
+**Double Wishbone (A-arm)**
+- Upper and lower control arms
+- Better geometry control
+- More complex and expensive
+- Used in performance/luxury vehicles
+
+**Multilink**
+- Multiple control arms per wheel
+- Precise control of wheel movement
+- Best handling characteristics
+- Most complex and expensive
+
+### Rear Suspension
+
+**Solid Axle (Live Axle)**
+- Both wheels connected by rigid axle
+- Simple, durable, high load capacity
+- Used on trucks, body-on-frame SUVs
+- Leaf springs or coil springs
+
+**Independent Rear Suspension (IRS)**
+- Each wheel moves independently
+- Better ride comfort and handling
+- Multilink or trailing arm designs
+- Standard on modern cars
+
+**Torsion Beam (Twist Beam)**
+- Semi-independent design
+- H-shaped beam connects wheels
+- Simple, compact, economical
+- Common on economy FWD cars
+
+## Wheel Alignment
+
+### Alignment Angles
+
+**Camber**
+- Tilt of wheel when viewed from front
+- Positive: Top tilts outward
+- Negative: Top tilts inward
+- Affects tire wear and cornering grip
+
+**Toe**
+- Direction wheels point when viewed from above
+- Toe-in: Front of wheels closer together
+- Toe-out: Front of wheels farther apart
+- Most critical for tire wear
+
+**Caster**
+- Tilt of steering axis when viewed from side
+- Positive caster aids straight-line stability
+- Affects steering effort and returnability
+
+### When to Align
+- After suspension work
+- After hitting curb or pothole
+- Uneven tire wear
+- Vehicle pulls to one side
+- Every 12,000-15,000 miles (preventive)
+
+## Suspension Maintenance
+
+### Inspection Points
+- Shock absorber leaks and performance
+- Ball joint wear (check for play)
+- Bushing condition (cracking, deterioration)
+- Spring condition (sagging, broken)
+- Tie rod end wear
+- Sway bar link condition
+
+### Warning Signs
+- Excessive bouncing after bumps
+- Nose dive during braking
+- Body roll in corners
+- Clunking over bumps
+- Uneven tire wear
+- Vehicle wandering or pulling
+- Steering wheel vibration

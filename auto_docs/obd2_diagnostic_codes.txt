@@ -1,0 +1,254 @@
+# OBD-II Diagnostic Trouble Codes (DTCs)
+
+## Overview
+
+OBD-II (On-Board Diagnostics II) is a standardized vehicle self-diagnostic system mandated in all US vehicles since 1996. It monitors emissions-related systems and provides standardized diagnostic trouble codes (DTCs) when issues are detected.
+
+## Code Structure
+
+DTCs are 5-character codes in the format: X0000
+
+### First Character - System
+- **P** = Powertrain (engine, transmission)
+- **B** = Body (airbags, A/C, lighting)
+- **C** = Chassis (ABS, steering, suspension)
+- **U** = Network (communication between modules)
+
+### Second Character - Code Type
+- **0** = Generic/SAE standard code
+- **1** = Manufacturer-specific code
+- **2** = Generic or manufacturer-specific
+- **3** = Generic or manufacturer-specific
+
+### Third Character - Subsystem
+For P codes:
+- 1 = Fuel and air metering
+- 2 = Fuel and air metering (injector circuit)
+- 3 = Ignition system or misfire
+- 4 = Auxiliary emissions controls
+- 5 = Vehicle speed and idle control
+- 6 = Computer output circuits
+- 7 = Transmission
+- 8 = Transmission
+
+### Fourth & Fifth Characters
+Specific fault identification (00-99)
+
+## Common Powertrain Codes (P Codes)
+
+### Fuel and Air Metering
+
+**P0100 - Mass Air Flow (MAF) Circuit Malfunction**
+- Symptoms: Rough idle, poor acceleration, reduced fuel economy
+- Causes: Dirty MAF sensor, air leak, wiring issue
+
+**P0101 - MAF Circuit Range/Performance Problem**
+- Symptoms: Hesitation, rough idle, stalling
+- Causes: Dirty/contaminated MAF, vacuum leak, intake leak
+
+**P0102 - MAF Circuit Low Input**
+- Symptoms: Engine runs rich, black smoke
+- Causes: MAF sensor failure, wiring open circuit
+
+**P0103 - MAF Circuit High Input**
+- Symptoms: Engine runs lean
+- Causes: MAF sensor failure, wiring short
+
+**P0106 - MAP Sensor Performance Problem**
+- Symptoms: Rough idle, hesitation, poor mileage
+- Causes: Vacuum leak, faulty MAP sensor, wiring
+
+**P0107 - MAP Circuit Low Input**
+- Causes: Sensor failure, wiring open, vacuum line disconnected
+
+**P0108 - MAP Circuit High Input**
+- Causes: Sensor failure, wiring short
+
+**P0110-P0114 - Intake Air Temperature (IAT) Sensor Issues**
+- Affects fuel mixture calculations
+- Check sensor and wiring
+
+**P0120-P0124 - Throttle Position Sensor (TPS) Issues**
+- P0121: TPS Range/Performance Problem
+- Symptoms: Surging, hesitation, poor throttle response
+- Causes: Faulty TPS, carbon on throttle body, wiring
+
+**P0130-P0167 - Oxygen Sensor Issues**
+- P0130: O2 Sensor Circuit (Bank 1 Sensor 1)
+- P0131: O2 Sensor Low Voltage
+- P0132: O2 Sensor High Voltage
+- P0133: O2 Sensor Slow Response
+- P0134: O2 Sensor No Activity
+- Note: Code doesn't always mean sensor is bad - could be exhaust leak, fuel system issue
+
+**P0171 - System Too Lean (Bank 1)**
+- Symptoms: Rough idle, hesitation, misfires
+- Causes: Vacuum leak, weak fuel pump, clogged injector, faulty MAF
+
+**P0172 - System Too Rich (Bank 1)**
+- Symptoms: Poor fuel economy, black smoke, rough idle
+- Causes: Leaking injector, faulty O2 sensor, fuel pressure regulator
+
+**P0174 - System Too Lean (Bank 2)**
+- Same as P0171 but for Bank 2 (V6/V8 engines)
+
+**P0175 - System Too Rich (Bank 2)**
+- Same as P0172 but for Bank 2
+
+### Ignition/Misfire Codes
+
+**P0300 - Random/Multiple Cylinder Misfire**
+- Symptoms: Rough idle, vibration, loss of power, flashing CEL
+- Causes: Spark plugs, coils, fuel injectors, vacuum leak, compression
+
+**P0301-P0312 - Cylinder Specific Misfire**
+- P0301 = Cylinder 1 misfire
+- P0302 = Cylinder 2 misfire
+- (Pattern continues for each cylinder)
+- Helps isolate which cylinder has the problem
+
+**P0325-P0334 - Knock Sensor Issues**
+- Affects timing and performance
+- Can cause reduced power (engine goes into safe mode)
+
+**P0335-P0339 - Crankshaft Position Sensor Issues**
+- P0335: CKP Sensor Circuit Malfunction
+- Symptoms: No start, stalling, rough running
+- Critical sensor for engine operation
+
+**P0340-P0349 - Camshaft Position Sensor Issues**
+- Affects timing, can cause no-start or rough running
+
+### Emissions Control Codes
+
+**P0400-P0409 - EGR (Exhaust Gas Recirculation) Issues**
+- P0401: EGR Insufficient Flow
+- P0402: EGR Excessive Flow
+- Causes: Carbon buildup, faulty EGR valve, clogged passages
+
+**P0420 - Catalyst System Efficiency Below Threshold (Bank 1)**
+- Very common code
+- Symptoms: Usually none (just CEL)
+- Causes: Failed catalytic converter, O2 sensor issue, exhaust leak
+- Note: Sometimes caused by fuel system problems damaging converter
+
+**P0430 - Catalyst System Efficiency Below Threshold (Bank 2)**
+- Same as P0420 for Bank 2
+
+**P0440-P0449 - EVAP System Issues**
+- P0440: EVAP System Malfunction
+- P0441: EVAP Incorrect Purge Flow
+- P0442: EVAP Small Leak Detected
+- P0446: EVAP Vent Control Circuit
+- Common cause: Loose or damaged gas cap
+
+**P0455 - EVAP System Large Leak**
+- Check gas cap first
+- Could be cracked hose, faulty purge valve
+
+### Vehicle Speed/Idle Control
+
+**P0500-P0503 - Vehicle Speed Sensor Issues**
+- Affects speedometer, transmission shifting, cruise control
+
+**P0505-P0509 - Idle Control System Issues**
+- P0505: Idle Control System Malfunction
+- Symptoms: Erratic idle, stalling
+- Causes: Dirty throttle body, faulty IAC valve, vacuum leak
+
+**P0520-P0532 - Oil Pressure Sensor Issues**
+- Warning: Verify actual oil pressure before driving
+
+### Transmission Codes (P07xx-P09xx)
+
+**P0700 - Transmission Control System Malfunction**
+- General transmission code, other codes usually present
+
+**P0715 - Input/Turbine Speed Sensor Circuit**
+- Symptoms: Harsh shifting, no shifting
+
+**P0720 - Output Speed Sensor Circuit**
+- Affects shift timing and speedometer
+
+**P0730 - Incorrect Gear Ratio**
+- Symptoms: Slipping, delayed shifts
+- Could indicate internal transmission problems
+
+**P0740-P0744 - Torque Converter Clutch Issues**
+- P0740: TCC Circuit Malfunction
+- Symptoms: Shudder, poor fuel economy
+
+**P0750-P0770 - Shift Solenoid Issues**
+- P0750: Shift Solenoid A Malfunction
+- P0755: Shift Solenoid B Malfunction
+- P0760: Shift Solenoid C Malfunction
+- Symptoms: Harsh or no shifts in specific gears
+
+## Body Codes (B Codes)
+
+**B0001-B0099** - Airbag/SRS System
+**B0100-B0199** - Airbag/SRS System
+**B1000-B1999** - Manufacturer-specific body codes
+**B2000-B2999** - Manufacturer-specific body codes
+
+## Chassis Codes (C Codes)
+
+**C0035-C0095** - ABS Wheel Speed Sensors
+**C0110-C0199** - ABS Pump/Motor
+**C0200-C0299** - ABS Module
+**C1000-C1999** - Manufacturer-specific
+
+## Network Codes (U Codes)
+
+**U0001** - High Speed CAN Communication Bus
+**U0100** - Lost Communication with ECM/PCM
+**U0101** - Lost Communication with TCM
+**U0121** - Lost Communication with ABS
+**U0140** - Lost Communication with BCM
+**U0155** - Lost Communication with Cluster
+
+## Diagnostic Tips
+
+### When You Get a Code:
+
+1. **Don't panic** - Many codes are minor issues
+2. **Record the code** - Write it down before clearing
+3. **Check for related codes** - Multiple codes give more information
+4. **Research the specific code** - Understand what system is affected
+5. **Check the simple things first**:
+   - Gas cap (EVAP codes)
+   - Air filter (performance codes)
+   - Fluid levels
+6. **Inspect wiring and connectors** - Many codes are wiring issues
+7. **Consider recent work** - Something may have been disturbed
+8. **Clear code and see if it returns** - Intermittent vs. persistent
+
+### Freeze Frame Data
+- Snapshot of engine conditions when code set
+- Includes: RPM, coolant temp, fuel trim, load, speed
+- Helps diagnose intermittent problems
+
+### Pending Codes
+- Issue detected but not confirmed
+- Usually needs to occur twice to set permanent code
+- Good for catching developing problems
+
+### Mode 6 Data
+- Raw test results from self-tests
+- Shows how close to threshold values are
+- Advanced diagnostic information
+
+## Tools for Reading Codes
+
+- **Basic Code Reader**: $20-50, reads/clears codes only
+- **OBD-II Scanner**: $50-200, shows live data, freeze frame
+- **Professional Scanner**: $200+, bi-directional control, programming
+- **Smartphone Apps**: Bluetooth OBD adapter + app (Torque, OBD Fusion)
+
+## Important Notes
+
+- A code indicates the system where a problem was detected, not necessarily the faulty part
+- Oxygen sensor codes don't always mean a bad O2 sensor
+- Clear codes after repairs to verify fix
+- Some codes require drive cycles to clear automatically
+- Flashing CEL = severe misfire, reduce power and get diagnosed immediately
